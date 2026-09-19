@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Order premium organic fertilizers online. Natural, eco-friendly solutions for healthier crops and better yields.">
+    <title>OrganicFarm - Organic Fertilizer Ordering System</title>
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+            <a class="navbar-brand" href="/"><span class="brand-icon">🌿</span> OrganicFarm</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto" id="authLinks">
+                    <!-- Dynamically populated by main.js -->
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h1>Grow <span>Healthy Crops</span> with Nature's Best Fertilizers</h1>
+                    <p class="mb-4">India's trusted platform for premium organic fertilizers. Chemical-free, eco-friendly, and delivered to your doorstep.</p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="/products.html" class="btn btn-accent btn-lg"><i class="bi bi-grid"></i> Browse Products</a>
+                        <a href="/register.html" class="btn btn-outline-light btn-lg"><i class="bi bi-person-plus"></i> Join Now - It's Free</a>
+                    </div>
+                    <div class="d-flex gap-4 mt-4">
+                        <div><h4 class="mb-0" style="color:var(--accent-yellow)">12+</h4><small>Products</small></div>
+                        <div><h4 class="mb-0" style="color:var(--accent-yellow)">500+</h4><small>Farmers</small></div>
+                        <div><h4 class="mb-0" style="color:var(--accent-yellow)">100%</h4><small>Organic</small></div>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center mt-4 mt-lg-0">
+                    <div style="font-size:12rem;line-height:1;opacity:0.9;">🌾</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CROP SUGGESTION WIDGET ==================== -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="suggest-widget">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-3 mb-lg-0">
+                        <h3><i class="bi bi-magic"></i> Smart Fertilizer Finder</h3>
+                        <p class="mb-0 opacity-75">Tell us your crop, and we'll recommend the best organic fertilizers for it!</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="d-flex gap-2">
+                            <select id="cropSelect" class="form-select form-select-lg">
+                                <option value="">Select your crop...</option>
+                                <option value="rice">🌾 Rice</option>
+                                <option value="wheat">🌾 Wheat</option>
+                                <option value="maize">🌽 Maize</option>
+                                <option value="vegetables">🥬 Vegetables</option>
+                                <option value="fruits">🍎 Fruits</option>
+                                <option value="cotton">🏵️ Cotton</option>
+                                <option value="sugarcane">🎋 Sugarcane</option>
+                                <option value="pulses">🫘 Pulses</option>
+                                <option value="flowers">🌸 Flowers</option>
+                            </select>
+                            <button class="btn btn-accent btn-lg" onclick="findFertilizers()">Find <i class="bi bi-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Suggestion Results -->
+                <div id="suggestionResults" class="mt-4" style="display:none;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FEATURED PRODUCTS ==================== -->
+    <section class="section-padding" style="background:var(--white);">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="section-title">🌱 Our Best Sellers</h2>
+                <p class="section-subtitle">Top-quality organic fertilizers trusted by thousands of farmers</p>
+            </div>
+            <div class="row" id="featuredProducts">
+                <div class="loading-spinner"><div class="spinner"></div></div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="/products.html" class="btn btn-primary-custom btn-lg"><i class="bi bi-grid"></i> View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY ORGANIC ==================== -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="section-title">Why Choose Organic Fertilizers?</h2>
+                <p class="section-subtitle">Better for your crops, your health, and the environment</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="glass-card p-4 text-center h-100">
+                        <div style="font-size:3rem;">🌍</div>
+                        <h5 class="mt-3">Eco-Friendly</h5>
+                        <p class="text-muted">No harmful chemicals. Safe for soil, water, and biodiversity.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="glass-card p-4 text-center h-100">
+                        <div style="font-size:3rem;">💪</div>
+                        <h5 class="mt-3">Better Soil Health</h5>
+                        <p class="text-muted">Improves soil structure, increases microbial activity, and boosts fertility long-term.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="glass-card p-4 text-center h-100">
+                        <div style="font-size:3rem;">📈</div>
+                        <h5 class="mt-3">Higher Quality Yield</h5>
+                        <p class="text-muted">Organic crops fetch premium prices and are preferred by health-conscious consumers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5>🌿 OrganicFarm</h5>
+                    <p class="small">India's trusted online platform for premium organic fertilizers. Empowering farmers with natural solutions for healthier crops.</p>
+                </div>
+                <div class="col-lg-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/products.html">Browse Products</a></li>
+                        <li><a href="/register.html">Create Account</a></li>
+                        <li><a href="/login.html">Login</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5>Contact Us</h5>
+                    <p class="small mb-1"><i class="bi bi-envelope"></i> support@organicfarm.com</p>
+                    <p class="small mb-1"><i class="bi bi-telephone"></i> +91 98765 43210</p>
+                    <p class="small"><i class="bi bi-geo-alt"></i> Green Valley, India</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="mb-0">&copy; 2024 OrganicFarm. All rights reserved. Made with 💚 for Indian Farmers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="/js/main.js"></script>
+    <script src="/js/i18n.js"></script>
+    <script src="/js/chatbot.js"></script>
+    <script>
+        // Load featured products (first 4)
+        async function loadFeatured() {
+            try {
+                const data = await apiCall('/api/fertilizers');
+                const featured = data.fertilizers.slice(0, 4);
+                document.getElementById('featuredProducts').innerHTML = featured.map(p => `
+                    <div class="col-md-6 col-lg-3 mb-4 animate-fadeIn">
+                        <div class="product-card card h-100">
+                            <div class="product-img-placeholder">${getProductEmoji(p.category)}</div>
+                            <div class="card-body d-flex flex-column">
+                                <span class="product-category">${p.category || 'General'}</span>
+                                <h5 class="card-title">${p.name}</h5>
+                                <p class="card-text text-muted small flex-grow-1">${(p.description||'').substring(0,60)}...</p>
+                                <div class="product-price mt-auto">${formatPrice(p.price)}</div>
+                                <a href="/product-detail.html?id=${p.id}" class="btn btn-primary-custom btn-sm mt-2">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+            } catch(e) {
+                document.getElementById('featuredProducts').innerHTML = '<p class="text-center text-muted">Products loading...</p>';
+            }
+        }
+
+        // Smart Fertilizer Finder
+        async function findFertilizers() {
+            const crop = document.getElementById('cropSelect').value;
+            if (!crop) { showToast('Please select a crop', 'warning'); return; }
+            const resultsDiv = document.getElementById('suggestionResults');
+            resultsDiv.style.display = 'block';
+            resultsDiv.innerHTML = '<div class="text-center py-3"><div class="spinner-border text-light"></div></div>';
+            try {
+                const data = await apiCall(`/api/suggest?crop=${crop}`);
+                if (data.suggestions.length === 0) {
+                    resultsDiv.innerHTML = '<p class="text-center mt-2">No specific fertilizers found for this crop. Try vermicompost as a general option.</p>';
+                    return;
+                }
+                resultsDiv.innerHTML = `
+                    <div class="p-3 rounded" style="background:rgba(255,255,255,0.1);">
+                        <p class="mb-2"><strong>💡 Tip:</strong> ${data.cropInfo.tip}</p>
+                        <p class="small mb-3">Season: ${data.cropInfo.season} | Soil: ${data.cropInfo.soilType}</p>
+                        <div class="row g-2">
+                            ${data.suggestions.slice(0,4).map(s => `
+                                <div class="col-md-3">
+                                    <div class="p-2 rounded text-center" style="background:rgba(255,255,255,0.15);">
+                                        <div style="font-size:2rem;">${getProductEmoji(s.category)}</div>
+                                        <h6 class="mt-1 mb-1" style="font-size:0.85rem;">${s.name}</h6>
+                                        <strong>${formatPrice(s.price)}</strong><br>
+                                        <a href="/product-detail.html?id=${s.id}" class="btn btn-sm btn-accent mt-1">View</a>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>`;
+            } catch(e) {
+                resultsDiv.innerHTML = '<p class="text-center">Failed to load suggestions</p>';
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', loadFeatured);
+    </script>
+</body>
+</html>

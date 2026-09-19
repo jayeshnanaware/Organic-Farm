@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Admin Login - OrganicFarm Management Panel">
+    <title>Admin Login - OrganicFarm</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="/css/style.css" rel="stylesheet">
+    <style>
+        .admin-login-body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 40%, #1b4332 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        .admin-login-card {
+            background: rgba(255,255,255,0.97);
+            border-radius: 20px;
+            box-shadow: 0 30px 80px rgba(0,0,0,0.4);
+            padding: 3rem;
+            width: 100%;
+            max-width: 440px;
+            animation: slideUp 0.5s ease;
+        }
+        .admin-login-card .brand-logo {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+        .admin-login-card .brand-logo .lock-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #1b4332, #40916c);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            margin: 0 auto 1rem;
+            box-shadow: 0 8px 24px rgba(27,67,50,0.35);
+        }
+        .admin-login-card h2 {
+            text-align: center;
+            color: #1b4332;
+            font-size: 1.7rem;
+            margin-bottom: 0.3rem;
+        }
+        .admin-login-card .subtitle {
+            text-align: center;
+            color: #6b7280;
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+        }
+        .admin-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: #fee2e2;
+            color: #991b1b;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin: 0 auto 1.5rem;
+        }
+        .form-control-admin {
+            border: 2px solid #e5e7eb;
+            border-radius: 10px;
+            padding: 0.8rem 1rem;
+            font-size: 0.95rem;
+            transition: border-color 0.2s;
+        }
+        .form-control-admin:focus {
+            border-color: #40916c;
+            box-shadow: 0 0 0 3px rgba(64,145,108,0.15);
+        }
+        .btn-admin-login {
+            background: linear-gradient(135deg, #1b4332, #40916c);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 0.85rem;
+            font-size: 1rem;
+            font-weight: 600;
+            width: 100%;
+            cursor: pointer;
+            transition: all 0.2s;
+            letter-spacing: 0.3px;
+        }
+        .btn-admin-login:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(27,67,50,0.35);
+            color: white;
+        }
+        .btn-admin-login:disabled {
+            opacity: 0.7;
+            transform: none;
+        }
+        .back-link {
+            text-align: center;
+            margin-top: 1.5rem;
+        }
+        .back-link a {
+            color: #40916c;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        .credentials-hint {
+            background: #f0fdf4;
+            border: 1px solid #bbf7d0;
+            border-radius: 10px;
+            padding: 0.9rem 1rem;
+            margin-bottom: 1.5rem;
+            font-size: 0.85rem;
+            color: #166534;
+        }
+        .credentials-hint strong { display: block; margin-bottom: 0.3rem; }
+        .input-icon-wrap { position: relative; }
+        .input-icon-wrap .bi {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #9ca3af;
+            font-size: 1.1rem;
+            z-index: 2;
+        }
+        .input-icon-wrap .form-control-admin {
+            padding-left: 2.5rem;
+        }
+        .toggle-password {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: #9ca3af;
+            cursor: pointer;
+            z-index: 2;
+        }
+    </style>
+</head>
+<body class="admin-login-body">
+
+    <div class="admin-login-card">
+        <div class="brand-logo">
+            <div class="lock-icon">🔐</div>
+            <h2>Admin Portal</h2>
+            <p class="subtitle">OrganicFarm Management System</p>
+            <div class="text-center">
+                <span class="admin-badge"><i class="bi bi-shield-lock-fill"></i> Restricted Access</span>
+            </div>
+        </div>
+
+        <!-- Credentials hint for demo -->
+        <div class="credentials-hint">
+            <strong>🌿 Demo Admin Credentials</strong>
+            Email: <code>admin@organicfarm.com</code><br>
+            Password: <code>admin123</code>
+        </div>
+
+        <form id="adminLoginForm" novalidate>
+            <div class="mb-3">
+                <label class="form-label fw-semibold" style="color:#374151;font-size:0.9rem;">Admin Email</label>
+                <div class="input-icon-wrap">
+                    <i class="bi bi-envelope-fill"></i>
+                    <input type="email" id="adminEmail" class="form-control form-control-admin"
+                           placeholder="admin@organicfarm.com" required autocomplete="email">
+                </div>
+            </div>
+            <div class="mb-4">
+                <label class="form-label fw-semibold" style="color:#374151;font-size:0.9rem;">Password</label>
+                <div class="input-icon-wrap">
+                    <i class="bi bi-lock-fill"></i>
+                    <input type="password" id="adminPassword" class="form-control form-control-admin"
+                           placeholder="Enter admin password" required autocomplete="current-password">
+                    <button type="button" class="toggle-password" onclick="togglePassword()">
+                        <i class="bi bi-eye" id="eyeIcon"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div id="loginError" class="alert alert-danger d-none py-2 mb-3" role="alert" style="border-radius:10px;font-size:0.9rem;"></div>
+
+            <button type="submit" class="btn-admin-login" id="loginBtn">
+                <i class="bi bi-shield-check"></i> Login to Admin Panel
+            </button>
+        </form>
+
+        <div class="back-link">
+            <a href="/"><i class="bi bi-arrow-left"></i> Back to Main Site</a>
+            &nbsp;|&nbsp;
+            <a href="/login.html"><i class="bi bi-person"></i> Farmer Login</a>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function togglePassword() {
+            const pwd = document.getElementById('adminPassword');
+            const icon = document.getElementById('eyeIcon');
+            if (pwd.type === 'password') {
+                pwd.type = 'text';
+                icon.className = 'bi bi-eye-slash';
+            } else {
+                pwd.type = 'password';
+                icon.className = 'bi bi-eye';
+            }
+        }
+
+        document.getElementById('adminLoginForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const email    = document.getElementById('adminEmail').value.trim();
+            const password = document.getElementById('adminPassword').value;
+            const btn      = document.getElementById('loginBtn');
+            const errorDiv = document.getElementById('loginError');
+
+            errorDiv.classList.add('d-none');
+
+            if (!email || !password) {
+                errorDiv.textContent = 'Please enter both email and password.';
+                errorDiv.classList.remove('d-none');
+                return;
+            }
+
+            btn.disabled = true;
+            btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Authenticating...';
+
+            try {
+                const res = await fetch('/api/auth/login', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    credentials: 'include',
+                    body: JSON.stringify({ email, password })
+                });
+                const data = await res.json();
+
+                if (data.success && data.user.role === 'admin') {
+                    btn.innerHTML = '<i class="bi bi-check-circle-fill me-2"></i>Success! Redirecting...';
+                    btn.style.background = 'linear-gradient(135deg, #065f46, #10b981)';
+                    setTimeout(() => window.location.href = '/admin/dashboard.html', 600);
+                } else if (data.success && data.user.role !== 'admin') {
+                    errorDiv.textContent = '⛔ Access denied. This portal is for administrators only.';
+                    errorDiv.classList.remove('d-none');
+                    btn.disabled = false;
+                    btn.innerHTML = '<i class="bi bi-shield-check"></i> Login to Admin Panel';
+                    // Log them out since they're not admin
+                    await fetch('/api/auth/logout', { method: 'POST', credentials: 'include' });
+                } else {
+                    errorDiv.textContent = data.message || 'Invalid email or password.';
+                    errorDiv.classList.remove('d-none');
+                    btn.disabled = false;
+                    btn.innerHTML = '<i class="bi bi-shield-check"></i> Login to Admin Panel';
+                }
+            } catch (err) {
+                errorDiv.textContent = 'Connection error. Please check your internet connection.';
+                errorDiv.classList.remove('d-none');
+                btn.disabled = false;
+                btn.innerHTML = '<i class="bi bi-shield-check"></i> Login to Admin Panel';
+            }
+        });
+    </script>
+    <script src="/js/i18n.js"></script>
+    <script src="/js/chatbot.js"></script>
+</body>
+</html>

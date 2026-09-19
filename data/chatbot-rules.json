@@ -1,0 +1,262 @@
+{
+  "crops": {
+    "rice": {
+      "fertilizers": [
+        {"name": "Vermicompost Premium", "quantity": "2-3 kg/sq.m", "method": "Basal application before transplanting", "precaution": "Ensure compost is fully matured"},
+        {"name": "Bio-NPK Consortium", "quantity": "1 liter/acre", "method": "Mix with FYM and broadcast", "precaution": "Apply before irrigation"},
+        {"name": "Cow Dung Compost", "quantity": "5-8 kg/sq.m", "method": "Mix with soil during puddling", "precaution": "Use well-decomposed compost only"}
+      ],
+      "tip": "Rice thrives with high nitrogen at tillering stage. Apply split doses for best results."
+    },
+    "wheat": {
+      "fertilizers": [
+        {"name": "Mustard Oil Cake", "quantity": "100-200 g/plant", "method": "Mix near root zone before sowing", "precaution": "Apply 2-3 weeks before sowing"},
+        {"name": "Bone Meal Organic", "quantity": "150-200 g/sq.m", "method": "Mix into topsoil before sowing", "precaution": "Do not over-apply in alkaline soils"},
+        {"name": "Vermicompost Premium", "quantity": "2 kg/sq.m", "method": "Basal application", "precaution": "Irrigate after application"}
+      ],
+      "tip": "Wheat responds well to phosphorus. Bone meal as base fertilizer gives strong root and grain development."
+    },
+    "maize": {
+      "fertilizers": [
+        {"name": "Fish Emulsion Fertilizer", "quantity": "10ml/liter water", "method": "Soil drenching near roots every 2 weeks", "precaution": "Dilute properly — do not apply concentrated"},
+        {"name": "Vermicompost Premium", "quantity": "2-3 kg/sq.m", "method": "Basal application before sowing", "precaution": "Mix thoroughly with soil"},
+        {"name": "Bio-NPK Consortium", "quantity": "1 liter/acre", "method": "Broadcast with FYM", "precaution": "Keep in shade, avoid direct sunlight"}
+      ],
+      "tip": "Maize is a heavy feeder. Provide nitrogen-rich fertilizers at vegetative stage for tall, healthy plants."
+    },
+    "cotton": {
+      "fertilizers": [
+        {"name": "Neem Cake Fertilizer", "quantity": "200-400 g/plant", "method": "Ring application around plant base", "precaution": "Mix with soil to prevent root burn"},
+        {"name": "Mustard Oil Cake", "quantity": "150-300 g/plant", "method": "Apply near root zone", "precaution": "Water after application"},
+        {"name": "Humic Acid Granules", "quantity": "5-8 kg/acre", "method": "Broadcast and irrigate", "precaution": "Can be mixed with other fertilizers"}
+      ],
+      "tip": "Cotton benefits from potassium and sulfur. Neem cake also protects against soil pests."
+    },
+    "sugarcane": {
+      "fertilizers": [
+        {"name": "Cow Dung Compost", "quantity": "8-10 kg/sq.m", "method": "Apply in furrows before planting", "precaution": "Use well-composted material only"},
+        {"name": "Neem Cake Fertilizer", "quantity": "300-500 g/plant", "method": "Band application near sets", "precaution": "Cover with soil after application"},
+        {"name": "Vermicompost Premium", "quantity": "3 kg/sq.m", "method": "Basal dressing", "precaution": "Ensure good moisture after application"}
+      ],
+      "tip": "Sugarcane is a long-duration crop. Split your fertilizer applications for sustained nutrition."
+    },
+    "vegetables": {
+      "fertilizers": [
+        {"name": "Vermicompost Premium", "quantity": "2-3 kg/sq.m", "method": "Mix into beds before transplanting", "precaution": "Fully decomposed compost only"},
+        {"name": "Seaweed Extract Liquid", "quantity": "5ml/liter water", "method": "Foliar spray every 15 days", "precaution": "Spray in morning or evening to avoid leaf burn"},
+        {"name": "Fish Emulsion Fertilizer", "quantity": "10ml/liter water", "method": "Soil application every 2 weeks", "precaution": "Dilute well before use"}
+      ],
+      "tip": "Vegetables need frequent feeding. Combine soil and foliar applications for best results."
+    },
+    "fruits": {
+      "fertilizers": [
+        {"name": "Bone Meal Organic", "quantity": "200-300 g/tree", "method": "Ring application twice a year", "precaution": "Best applied before flowering"},
+        {"name": "Vermicompost Premium", "quantity": "3-5 kg/tree", "method": "Apply in ring around drip zone", "precaution": "Do not touch trunk"},
+        {"name": "Seaweed Extract Liquid", "quantity": "5ml/liter", "method": "Foliar spray monthly", "precaution": "Spray during cool hours"}
+      ],
+      "tip": "Fruit trees need phosphorus and micronutrients for good flowering and fruit set."
+    },
+    "pulses": {
+      "fertilizers": [
+        {"name": "Rock Phosphate Natural", "quantity": "200-300 g/sq.m", "method": "Mix into soil at land preparation", "precaution": "More effective in acidic soils"},
+        {"name": "Vermicompost Premium", "quantity": "2 kg/sq.m", "method": "Basal application", "precaution": "Avoid excess nitrogen — pulses fix their own"},
+        {"name": "Bio-NPK Consortium", "quantity": "500ml/acre", "method": "Seed treatment or soil application", "precaution": "Do not mix with chemical fertilizers"}
+      ],
+      "tip": "Pulses fix atmospheric nitrogen. Avoid heavy nitrogen fertilizers — focus on phosphorus."
+    },
+    "flowers": {
+      "fertilizers": [
+        {"name": "Bone Meal Organic", "quantity": "100-200 g/sq.m", "method": "Mix into soil monthly", "precaution": "Excellent for flowering promotion"},
+        {"name": "Seaweed Extract Liquid", "quantity": "5ml/liter", "method": "Foliar spray every 10 days", "precaution": "Use in morning"},
+        {"name": "Panchagavya Organic", "quantity": "30ml/liter", "method": "Spray weekly during bud formation", "precaution": "Use fresh preparation"}
+      ],
+      "tip": "Phosphorus promotes flowering. Use bone meal as base and seaweed for regular nutrition."
+    },
+    "potato": {
+      "fertilizers": [
+        {"name": "Mustard Oil Cake", "quantity": "100-150 g/plant", "method": "Apply at planting", "precaution": "Do not apply when planting — wait 2 weeks"},
+        {"name": "Cow Dung Compost", "quantity": "5-8 kg/sq.m", "method": "Mix into ridges before planting", "precaution": "Well-decomposed only"},
+        {"name": "Rock Phosphate Natural", "quantity": "250 g/sq.m", "method": "Broadcast before bed preparation", "precaution": "Mix deeply into soil"}
+      ],
+      "tip": "Potato needs potassium for tuber development. Avoid excess nitrogen which causes leafy growth."
+    },
+    "tomato": {
+      "fertilizers": [
+        {"name": "Vermicompost Premium", "quantity": "2-3 kg/sq.m", "method": "Apply at transplanting", "precaution": "Mix with root zone soil"},
+        {"name": "Seaweed Extract Liquid", "quantity": "5ml/liter", "method": "Foliar spray every 2 weeks", "precaution": "Avoid spraying during flowering"},
+        {"name": "Bone Meal Organic", "quantity": "100-150 g/plant", "method": "Apply monthly around base", "precaution": "Water after application"}
+      ],
+      "tip": "Tomatoes need calcium to prevent blossom-end rot. Bone meal provides both phosphorus and calcium."
+    },
+    "general": {
+      "fertilizers": [
+        {"name": "Vermicompost Premium", "quantity": "2-3 kg/sq.m", "method": "Mix into soil before planting", "precaution": "Fully matured compost recommended"},
+        {"name": "Bio-NPK Consortium", "quantity": "1 liter/acre", "method": "Broadcast with FYM", "precaution": "Avoid mixing with chemical fertilizers"}
+      ],
+      "tip": "For best results, always start with organic compost as a base and add specific fertilizers based on crop needs."
+    }
+  },
+  "soils": {
+    "black soil": {
+      "fertilizers": [
+        {"name": "Humic Acid Granules", "quantity": "5 kg/acre", "method": "Broadcast before irrigation", "precaution": "Improves clay particle binding"},
+        {"name": "Neem Cake Fertilizer", "quantity": "200-300 g/plant", "method": "Ring application", "precaution": "Black soil retains moisture — avoid waterlogging"}
+      ],
+      "tip": "Black soil is naturally fertile but can become waterlogged. Humic acid improves aeration and structure."
+    },
+    "red soil": {
+      "fertilizers": [
+        {"name": "Vermicompost Premium", "quantity": "3 kg/sq.m", "method": "High dose for water retention", "precaution": "Red soil drains fast — increase organic matter"},
+        {"name": "Cow Dung Compost", "quantity": "8-10 kg/sq.m", "method": "Mix thoroughly", "precaution": "Apply before every crop season"}
+      ],
+      "tip": "Red soil is low in nitrogen and organic matter. Heavy compost application is essential."
+    },
+    "sandy soil": {
+      "fertilizers": [
+        {"name": "Cow Dung Compost", "quantity": "10 kg/sq.m", "method": "Large quantities to improve water retention", "precaution": "Apply annually to build organic matter"},
+        {"name": "Seaweed Extract Liquid", "quantity": "5ml/liter", "method": "Frequent foliar sprays", "precaution": "Sandy soil leaches nutrients quickly"}
+      ],
+      "tip": "Sandy soil has poor water and nutrient retention. Add large amounts of organic matter and use slow-release fertilizers."
+    },
+    "clay soil": {
+      "fertilizers": [
+        {"name": "Humic Acid Granules", "quantity": "8-10 kg/acre", "method": "Broadcast and water in", "precaution": "Improves drainage in clay"},
+        {"name": "Green Manure Seeds Mix", "quantity": "As directed", "method": "Grow and plough in", "precaution": "Best natural way to improve clay structure"}
+      ],
+      "tip": "Clay soil retains too much water. Use humic acid and green manures to improve structure and drainage."
+    },
+    "loamy soil": {
+      "fertilizers": [
+        {"name": "Vermicompost Premium", "quantity": "2 kg/sq.m", "method": "Standard application", "precaution": "Ideal soil — maintain organic matter levels"},
+        {"name": "Fish Emulsion Fertilizer", "quantity": "10ml/liter", "method": "Soil application", "precaution": "Loamy soil is perfect for most crops"}
+      ],
+      "tip": "Loamy soil is ideal for farming. Maintain it with regular organic inputs to preserve its excellent properties."
+    },
+    "alluvial soil": {
+      "fertilizers": [
+        {"name": "Mustard Oil Cake", "quantity": "150-200 g/plant", "method": "Apply at root zone", "precaution": "Alluvial soil is fertile but may need potassium"},
+        {"name": "Rock Phosphate Natural", "quantity": "200 g/sq.m", "method": "Basal application", "precaution": "Good for most crops in Gangetic plains"}
+      ],
+      "tip": "Alluvial soil is highly fertile. Focus on maintaining balanced nutrition rather than large doses."
+    },
+    "general": {
+      "fertilizers": [
+        {"name": "Vermicompost Premium", "quantity": "2-3 kg/sq.m", "method": "Mix into topsoil", "precaution": "Suitable for all soil types"}
+      ],
+      "tip": "Add organic compost to any soil type to improve its structure and fertility."
+    }
+  },
+  "seasons": {
+    "kharif": {
+      "fertilizers": [
+        {"name": "Cow Dung Compost", "quantity": "5-8 kg/sq.m", "method": "Apply before monsoon planting", "precaution": "Monsoon moisture activates nutrients well"}
+      ],
+      "tip": "Kharif crops benefit from pre-monsoon soil preparation. Apply compost 2-3 weeks before sowing."
+    },
+    "rabi": {
+      "fertilizers": [
+        {"name": "Bone Meal Organic", "quantity": "150-200 g/sq.m", "method": "Mix into soil before sowing", "precaution": "Rabi crops in dry conditions need phosphorus for root development"}
+      ],
+      "tip": "Rabi crops need good root establishment. Phosphorus-rich fertilizers are essential during this season."
+    },
+    "summer": {
+      "fertilizers": [
+        {"name": "Seaweed Extract Liquid", "quantity": "5ml/liter", "method": "Frequent foliar spray in morning", "precaution": "Spray only in early morning to prevent leaf burn"}
+      ],
+      "tip": "Summer crops face heat stress. Seaweed extract builds heat tolerance and reduces stress."
+    },
+    "zaid": {
+      "fertilizers": [
+        {"name": "Fish Emulsion Fertilizer", "quantity": "10ml/liter", "method": "Every 10 days soil application", "precaution": "Shorter season — use fast-acting fertilizers"}
+      ],
+      "tip": "Zaid (summer) crops have a short growing window. Use fast-release liquid fertilizers for quick nutrition."
+    }
+  },
+  "stages": {
+    "germination": {
+      "fertilizers": [
+        {"name": "Seaweed Extract Liquid", "quantity": "5ml/liter", "method": "Seed soaking for 2 hours or soil drench", "precaution": "Promotes faster, uniform germination"}
+      ],
+      "tip": "At germination, use seaweed extract for seed treatment to improve germination rate and seedling vigor."
+    },
+    "vegetative": {
+      "fertilizers": [
+        {"name": "Fish Emulsion Fertilizer", "quantity": "10ml/liter", "method": "Soil application every 2 weeks", "precaution": "High nitrogen needed for leaf growth"}
+      ],
+      "tip": "Vegetative stage requires nitrogen for leaf and stem growth. Use fish emulsion or vermicompost."
+    },
+    "flowering": {
+      "fertilizers": [
+        {"name": "Bone Meal Organic", "quantity": "100-150 g/plant", "method": "Apply around base monthly", "precaution": "Phosphorus is essential for flower formation"},
+        {"name": "Panchagavya Organic", "quantity": "30ml/liter", "method": "Foliar spray weekly", "precaution": "Spray in early morning"}
+      ],
+      "tip": "Reduce nitrogen at flowering stage. Increase phosphorus and potassium for better flower and fruit set."
+    },
+    "fruiting": {
+      "fertilizers": [
+        {"name": "Seaweed Extract Liquid", "quantity": "5ml/liter", "method": "Foliar spray every 10 days", "precaution": "Promotes fruit size and quality"},
+        {"name": "Panchagavya Organic", "quantity": "30ml/liter", "method": "Spray on developing fruits", "precaution": "Continue until harvest"}
+      ],
+      "tip": "During fruiting, micronutrients from seaweed enhance fruit quality, color, and size."
+    },
+    "harvest": {
+      "fertilizers": [
+        {"name": "Green Manure Seeds Mix", "quantity": "As per field size", "method": "Sow immediately after harvest for soil rejuvenation", "precaution": "Good practice to restore soil fertility"}
+      ],
+      "tip": "After harvest, grow a green manure crop to restore nitrogen and organic matter in the soil."
+    }
+  },
+  "symptoms": {
+    "yellow leaves": {
+      "fertilizers": [
+        {"name": "Fish Emulsion Fertilizer", "quantity": "10ml/liter", "method": "Foliar spray immediately, repeat weekly", "precaution": "Yellow leaves = nitrogen deficiency. Act fast."},
+        {"name": "Bio-NPK Consortium", "quantity": "1 liter/acre", "method": "Soil application urgently", "precaution": "Check if it is nitrogen or iron deficiency"}
+      ],
+      "tip": "Yellow leaves typically indicate nitrogen or iron deficiency. Fish emulsion provides quick nitrogen. If interveinal yellowing, it may be iron — use chelated micronutrients."
+    },
+    "nitrogen deficiency": {
+      "fertilizers": [
+        {"name": "Fish Emulsion Fertilizer", "quantity": "10ml/liter water", "method": "Soil application + foliar spray", "precaution": "Fast-acting nitrogen source"},
+        {"name": "Vermicompost Premium", "quantity": "3 kg/sq.m", "method": "Top dressing immediately", "precaution": "Slow-release but long-lasting"},
+        {"name": "Mustard Oil Cake", "quantity": "200-300 g/plant", "method": "Apply near root zone", "precaution": "Water well after application"}
+      ],
+      "tip": "Nitrogen deficiency causes yellowing from lower leaves upward. Apply nitrogen-rich fertilizers immediately and follow with compost."
+    },
+    "phosphorus deficiency": {
+      "fertilizers": [
+        {"name": "Bone Meal Organic", "quantity": "150-200 g/sq.m", "method": "Mix into soil around plants", "precaution": "Purple discoloration = phosphorus deficiency"},
+        {"name": "Rock Phosphate Natural", "quantity": "250 g/sq.m", "method": "Broadcast and water in", "precaution": "Most effective in acidic soils"}
+      ],
+      "tip": "Phosphorus deficiency shows as purple/red tint on leaves and poor root development. Use bone meal for quick fix."
+    },
+    "weak growth": {
+      "fertilizers": [
+        {"name": "Humic Acid Granules", "quantity": "5-8 kg/acre", "method": "Broadcast and irrigate", "precaution": "Improves nutrient availability from soil"},
+        {"name": "Seaweed Extract Liquid", "quantity": "5ml/liter", "method": "Foliar spray every 10 days", "precaution": "Contains natural growth hormones"},
+        {"name": "Panchagavya Organic", "quantity": "30ml/liter", "method": "Spray on foliage", "precaution": "Boosts plant immunity and growth"}
+      ],
+      "tip": "Weak growth may indicate poor soil structure or multiple nutrient deficiencies. Start with humic acid to unlock existing nutrients."
+    },
+    "pest damage": {
+      "fertilizers": [
+        {"name": "Neem Cake Fertilizer", "quantity": "300-500 g/plant", "method": "Apply around plant base and mix with soil", "precaution": "Natural pesticide and fertilizer combined"},
+        {"name": "Panchagavya Organic", "quantity": "30ml/liter", "method": "Regular spraying builds plant immunity", "precaution": "Healthy plants resist pests better"}
+      ],
+      "tip": "Neem cake fertilizer is both a fertilizer and a natural pesticide. Healthy, well-nourished plants resist pests better."
+    },
+    "poor root growth": {
+      "fertilizers": [
+        {"name": "Bone Meal Organic", "quantity": "150-200 g/sq.m", "method": "Apply at root zone depth", "precaution": "Phosphorus drives root development"},
+        {"name": "Humic Acid Granules", "quantity": "5 kg/acre", "method": "Mix into root zone soil", "precaution": "Opens soil structure for root expansion"}
+      ],
+      "tip": "Poor root growth needs phosphorus and good soil aeration. Bone meal + humic acid combination is very effective."
+    },
+    "leaf curl": {
+      "fertilizers": [
+        {"name": "Seaweed Extract Liquid", "quantity": "5ml/liter", "method": "Foliar spray immediately", "precaution": "Leaf curl can indicate potassium or micronutrient deficiency"},
+        {"name": "Vermicompost Premium", "quantity": "2-3 kg/sq.m", "method": "Top dressing", "precaution": "Ensure proper irrigation"}
+      ],
+      "tip": "Leaf curl may indicate potassium deficiency, viral stress, or water stress. Seaweed extract provides micronutrients and reduces stress."
+    }
+  }
+}

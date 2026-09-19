@@ -1,0 +1,23 @@
+{
+  "nav": {
+    "home": "Home", "products": "Products", "cart": "Cart",
+    "orders": "My Orders", "schemes": "Gov. Schemes",
+    "login": "Login", "register": "Register", "logout": "Logout", "admin": "Admin Panel"
+  },
+  "hero": {
+    "title": "Grow Healthy Crops with Nature's Best Fertilizers",
+    "subtitle": "India's trusted platform for premium organic fertilizers. Chemical-free, eco-friendly, and delivered to your doorstep.",
+    "browse": "Browse Products", "join": "Join Now - It's Free"
+  },
+  "products": "products", "farmers": "Farmers", "organic": "Organic",
+  "finder": { "title": "Smart Fertilizer Finder", "subtitle": "Tell us your crop, and we'll recommend the best organic fertilizers!",
+    "select": "Select your crop...", "find": "Find" },
+  "bestsellers": "Our Best Sellers", "view_all": "View All Products",
+  "why": { "title": "Why Choose Organic Fertilizers?", "sub": "Better for your crops, your health, and the environment" },
+  "login": { "title": "Welcome Back!", "email": "Email Address", "password": "Password", "btn": "Login", "no_account": "Don't have an account?", "register": "Register here" },
+  "register": { "title": "Create Farmer Account", "name": "Full Name", "email": "Email", "phone": "Phone Number", "address": "Farm Address", "password": "Password", "confirm": "Confirm Password", "btn": "Create Account", "have_account": "Already have an account?" },
+  "cart": { "title": "My Cart", "empty": "Your cart is empty", "checkout": "Proceed to Checkout", "total": "Total" },
+  "orders": { "title": "My Orders", "empty": "No orders yet", "status": "Status", "amount": "Amount", "date": "Date" },
+  "schemes": { "title": "Government Schemes for Farmers", "central": "Central Government", "state": "State Government", "all": "All Schemes", "apply": "Apply Now", "details": "View Details" },
+  "chatbot": { "title": "Fertilizer Advisor", "greet": "Hello! I'm your fertilizer advisor. What crop are you growing?", "crop_q": "What is your crop?", "soil_q": "What type of soil do you have?", "season_q": "What season is it?", "stage_q": "What growth stage?", "symptom_q": "Any symptoms or problems?", "send": "Send", "recommend": "Based on your inputs, here are my recommendations:" }
+}
